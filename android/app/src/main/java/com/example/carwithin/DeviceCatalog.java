@@ -12,4 +12,7 @@ public final class DeviceCatalog {
     public static boolean tailingCandidate(String name) {
         return name!=null && name.matches("TL-DASH-[A-Fa-f0-9]{6}");
     }
+    public static boolean nwg150Candidate(String name) {
+        return name!=null && name.startsWith("DIRECT-go-NWG150");
+    }
 }
